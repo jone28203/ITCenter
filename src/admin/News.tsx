@@ -324,7 +324,7 @@ const role=localStorage.getItem("role");
   <CKEditor
     editor={ClassicEditor as any}
     data={formData.content}
-    onChange={(event, editor) => {
+    onChange={(_, editor) => {
       const data = editor.getData();
       setFormData((prev) => ({ ...prev, content: data }));
     }}
